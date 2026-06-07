@@ -1,0 +1,9 @@
+apiVersion: 1
+
+providers:
+  - name: Study Pulse Dashboards
+    orgId: 1
+    folder: Study Pulse
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
